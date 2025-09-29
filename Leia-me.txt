@@ -1,0 +1,7 @@
+devem ser executados:
+
+-> uvicorn API:app --reload
+e deixar rodando
+
+-> streamlit run interface.py 
+em outro terminal para rodar a interface
