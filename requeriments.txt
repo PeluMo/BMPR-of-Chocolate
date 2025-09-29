@@ -1,0 +1,17 @@
+# Dependências principais para a API e a Interface
+fastapi
+pydantic
+streamlit
+uvicorn # Necessário para servir a API do FastAPI (embora não esteja no seu código, é padrão para FastAPI)
+
+# Dependências de Data Science e Machine Learning
+pandas
+numpy
+scikit-learn # Usado para o modelo MLPRegressor e o Pipeline
+skops # Usado para carregar e salvar o modelo (sio.load e sio.dump)
+
+# Dependências adicionais para o script de treinamento (rnn.py)
+matplotlib # Usado para plotar a curva de aprendizado
+seaborn
+Pillow # Usado para a imagem na interface (from PIL import Image)
+joblib # Usado para salvar o modelo em formato .pkl
